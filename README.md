@@ -3,22 +3,18 @@ Projet µC, création d'un visualiseur de fréquence en arduino
 
 
 ---------------------------------------------------------------------------------------
-#Role affichage :
+## Role affichage :
 cablage + compilation du code pour afficher “ Hello, World !”+ modif sur les pins directement sur le code
 
 /*
  LiquidCrystal Library - Hello World
-
-
 Demonstrates the use a 16x2 LCD display.  The LiquidCrystal
 library works with all LCD displays that are compatible with the
 Hitachi HD44780 driver. There are many of them out there, and you
 can usually tell them by the 16-pin interface.
 
-
 This sketch prints "Hello World!" to the LCD
 and shows the time.
-
 
  The circuit:
 * LCD RS pin to digital pin 12
@@ -34,7 +30,6 @@ and shows the time.
 * ends to +5V and ground
 * wiper to LCD VO pin (pin 3)
 
-
 Library originally added 18 Apr 2008
 by David A. Mellis
 library modified 5 Jul 2009
@@ -45,26 +40,16 @@ modified 22 Nov 2010
 by Tom Igoe
 modified 7 Nov 2016
 by Arturo Guadalupi
-
-
 This example code is in the public domain.
-
-
 https://docs.arduino.cc/learn/electronics/lcd-displays
-
-
 */
-
-
 // include the library code:
 #include <LiquidCrystal.h>
-
 
 // initialize the library by associating any needed LCD interface pin
 // with the arduino pin number it is connected to
 const int rs = 2, en = 3, d4 = 4, d5 = 5, d6 = 6, d7 = 7;
 LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
-
 
 void setup() {
  // set up the LCD's number of columns and rows:
@@ -72,7 +57,6 @@ void setup() {
  // Print a message to the LCD.
  lcd.print("hello, world!");
 }
-
 
 void loop() {
  // set the cursor to column 0, line 1
@@ -82,7 +66,8 @@ void loop() {
  lcd.print(millis() / 1000);
 
 
-#Role acquisition :
+
+## Role acquisition :
 1. Brancher le microphone MAX9814 à l'Arduino.
 2. Récupérer le son grâce à la fonction analogRead().
 3. Prendre 256 mesures du signal sonore.
@@ -136,7 +121,6 @@ void acquerir() {
   }
 }
 
-
 // Test de l'acquisition
 // Affichage du signal dans le Traceur série
 void testerAcquisition() {
@@ -150,7 +134,7 @@ void testerAcquisition() {
 }
 ```
 
-Role traitement : 
+## Role traitement : 
 Test 2 :
 
 les octaves sont visible en changeant de note, avec un générateur de fréquence la modulation est visible encore plus clairement avec une octave vraiment visible par note

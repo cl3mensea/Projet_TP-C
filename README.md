@@ -3,7 +3,22 @@ Projet µC, création d'un visualiseur de fréquence en arduino
 
 
 ---------------------------------------------------------------------------------------
-## Role affichage :
+
+## Étape 1 :
+Composition équipe : 
+* Christa = Acquisition 
+* Janette = Affichage
+* Clément = Traitement
+
+Architecture projet : 
+- --/[Spectrum_Start.ino](https://github.com/cl3mensea/Projet_TP-C/blob/main/SpectrumStart/SpectrumStart.ino)
+- ----/[Affichage.ino](https://github.com/cl3mensea/Projet_TP-C/blob/main/SpectrumStart/affichage.ino)
+- ----/[Traitement.ino](https://github.com/cl3mensea/Projet_TP-C/blob/main/SpectrumStart/traitement.ino)
+- ----/[Acquisition.ino](https://github.com/cl3mensea/Projet_TP-C/blob/main/SpectrumStart/acquisition.ino)
+
+
+## Étape 2 :
+#### Role affichage :
 cablage + compilation du code pour afficher “ Hello, World !”+ modif sur les pins directement sur le code
 
 /*
@@ -67,7 +82,7 @@ void loop() {
 
 
 
-## Role acquisition :
+#### Role acquisition :
 1. Brancher le microphone MAX9814 à l'Arduino.
 2. Récupérer le son grâce à la fonction analogRead().
 3. Prendre 256 mesures du signal sonore.
@@ -134,16 +149,19 @@ void testerAcquisition() {
 }
 ```
 
-## Role traitement : 
+#### Role traitement : 
 Test 2 :
 
 les octaves sont visible en changeant de note, avec un générateur de fréquence la modulation est visible encore plus clairement avec une octave vraiment visible par note
 
 Test 4 :
 
+Comportement attendu d'après le sujet : au traceur série, le niveau reste bas et à peu près stable en silence, puis augmente en parlant ou en sifflant.
+
+## Etape 3 :
 
 
-Objet et société (Usages et public):
+#### Objet et société (Usages et public):
 
 Nous avons choisi de destiner notre visualiseur de spectre principalement aux personnes sourdes ou malentendantes. L'objectif est de rendre les sons visibles grâce à l'afficheur LCD, en indiquant l'octave la plus forte et son niveau sonore.
 

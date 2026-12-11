@@ -3,7 +3,7 @@ Projet µC, création d'un visualiseur de fréquence en arduino
 
 
 ---------------------------------------------------------------------------------------
-#Role affichage :# 
+#Role affichage :
 cablage + compilation du code pour afficher “ Hello, World !”+ modif sur les pins directement sur le code
 
 /*
@@ -82,7 +82,7 @@ void loop() {
  lcd.print(millis() / 1000);
 
 
-#Role acquisition : #
+#Role acquisition :
 1. Brancher le microphone MAX9814 à l'Arduino.
 2. Récupérer le son grâce à la fonction analogRead().
 3. Prendre 256 mesures du signal sonore.

@@ -19,6 +19,9 @@ Architecture projet :
 
 ## Étape 2 :
 #### Role affichage :
+
+![Image](https://github.com/cl3mensea/Projet_TP-C/blob/main/SpectrumStart/Assets/Montage_arduino.jpg) 
+
 cablage + compilation du code pour afficher “ Hello, World !”+ modif sur les pins directement sur le code
 
 /*
@@ -160,8 +163,9 @@ Comportement attendu d'après le sujet : au traceur série, le niveau reste bas 
 
 ## Etape 3 :
 
+Le projet à permis de mettre a l'épreuve la coordination au sein de notre équipe. La gestion du cablage à requis une certaines attention pour pouvoir arriver à nos fin. Malheureusement l'affichage lors de l'étape d'integration n'a pas fonctionner. Et le projet nous a permis de dévelloper et comprendre les bases de la conversion numérique analogique. 
 
-#### Objet et société (Usages et public):
+## Objet et société (Usages et public):
 
 Nous avons choisi de destiner notre visualiseur de spectre principalement aux personnes sourdes ou malentendantes. L'objectif est de rendre les sons visibles grâce à l'afficheur LCD, en indiquant l'octave la plus forte et son niveau sonore.
 
